@@ -5,15 +5,13 @@
 | ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) | ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) | ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) | ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) |
 |---|---|---|---|---|
 
-> *Managing daily spending, budgets, and getting smart financial insights has never been easier.*
-
 ---
 
-I built this project to practice advanced full-stack web development. It pushed me to learn how to handle secure authentication, connect AI APIs, build complex UI components, and connect a Node/Express backend to a MongoDB database.
+I built this project to practice full-stack web development.
 
 <br />
 
-## ✨ Key Features Built
+## Key Features Built
 
 * 🔐 **Custom User Authentication:** Built a fully secure login/signup system using JWT (JSON Web Tokens) stored in HttpOnly cookies to prevent XSS attacks.
 * 💳 **Transaction Management:** Full CRUD operations for daily transactions, including advanced search, filtering, and sorting to easily find past expenses.
@@ -41,7 +39,7 @@ I built this project to practice advanced full-stack web development. It pushed 
 
 <br />
 
-## 🚀 How to run this locally
+##  How to run this locally
 
 If you want to run my code on your own computer, follow these steps:
 
